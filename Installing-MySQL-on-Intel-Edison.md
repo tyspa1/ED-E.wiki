@@ -8,7 +8,7 @@ src/gz core2-32 http://repo.opkg.net/edison/repo/core2-32`
 3. run `opkg update`
 4. run `opkg install mariadb`
 5. run `opkg install boost`
-5. start server with `mysqld -user=mysql &`
+6. run `opkg install libmysqlclient-dev`
 
 ### Installing C++ Connector
-1. run `https://dev.mysql.com/get/Downloads/Connector-C++/mysql-connector-c++-1.1.6-linux-glibc2.5-x86-64bit.tar.gz`
+1. run `http://dev.mysql.com/get/Downloads/Connector-C++/mysql-connector-c++-1.1.6.tar.gz`
