@@ -10,15 +10,7 @@
 
 ### Install required packages
 3. run `opkg update`
-4. run `opkg install mariadb`
 5. run `opkg install boost`
 6. run `opkg install boost-dev`
 6. run `opkg install libmysqlclient-dev`
-
-### Install C++ Connector
-1. run `wget http://dev.mysql.com/get/Downloads/Connector-C++/mysql-connector-c++-1.1.6.tar.gz`
-2. extract with `tar -zxvf mysql-connector-c++-1.1.6.tar.gz`
-3. Switch directories `cd mysql-connector-c++-1.1.6`
-4. `cmake .`
-5. `make`
-6. `make install`
+4. run `opkg install mariadb`
