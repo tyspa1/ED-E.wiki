@@ -1,1 +1,0 @@
-Moved to https://communities.intel.com/message/329645#329645
